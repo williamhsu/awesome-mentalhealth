@@ -34,6 +34,7 @@ A curated list of anything remotely related to mental health, sorted by alphabet
 ## Platforms
 - [kuakua.app](https://kuakua.app/) - A platform that collects and shares mental health resources with you.
 - [if-me.org](https://www.if-me.org/) - Platform for sharing your mental health experiences with the people you choose.
+- [TherapyMatched](https://therapymatched.com/) - Free directory of US therapists and group practices, checked against the NPI registry, with a short questionnaire that matches people to therapists and explains each match.
 - [Vrendle](https://vrendle.com) - Virtual Reality platform for mental healthcare providers.
 
 ## Resources
